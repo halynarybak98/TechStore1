@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: cadetblue;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.product {
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: pink;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+}
